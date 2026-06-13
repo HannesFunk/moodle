@@ -50,3 +50,11 @@
 .tox-silver-sink[data-bs-theme="dark"] svg[data-buttonsource="moodle"] {
     filter: invert(1) hue-rotate(180deg);
 }
+
+.tox .tox-textarea[data-mce-name="code"] {
+    font-family: Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace;
+}
+
+.tox .tox-textarea-wrap .tox-textarea[data-mce-name="code"]:focus {
+    font-family: Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace;
+}
